@@ -1,77 +1,133 @@
-🎄 Advent of Code — My Solutions
 
-Welcome to my Advent of Code repository!
 
-This is where I'll be sharing my solutions for this year's challenges. I'll upload them whenever I find the time to solve them. Since the leaderboard is gone, there's no more racing against the clock — just coding, learning, and having fun!
+# 🎄 Advent of Code — The Repository
 
-🧠 No AI, just my brain!
+> *25 days. Countless puzzles. One brain. Zero AI.*
 
-All solutions are written by me, without using AI. The goal is to challenge myself, improve my problem-solving skills, and have fun along the way.
+Welcome to my little corner of **Advent of Code**.
 
-📺 Watch me solve them live!
+A collection of solutions, experiments, and late-night debugging sessions. I'll be uploading my solutions whenever I find the time to crack each challenge.
 
-Want to see how I approach the challenges? Join me on Twitch and watch me solve them live!
+No leaderboard. No race against time. No pressure.
 
-👉 https://www.twitch.tv/aperages
+Just puzzles, code, problem-solving, and the satisfaction of finding the answer.
 
-⚙️ Getting Started
+---
 
-All you need to do is clone the repository:
+## 🧠 The Rules of the Game
 
-bash
+**No AI. Just my brain.**
 
+Every solution in this repository is written by me, from scratch.
+
+The point isn't to be the fastest or write the fanciest code. It's about:
+
+- Challenging myself with unfamiliar problems.
+- Improving my problem-solving skills.
+- Exploring different approaches and algorithms.
+- Learning something new every day.
+
+Mistakes are part of the process. So are questionable variable names.
+
+---
+
+## 📺 Watch the Chaos Live
+
+Want to see how the solutions come to life?
+
+Join me on Twitch for live coding sessions, debugging adventures, and the occasional existential crisis over a puzzle.
+
+**[🔴 Watch live on Twitch](https://www.twitch.tv/aperages)**
+
+---
+
+## ⚙️ Getting Started
+
+Clone the repository:
+
+```bash
 git clone <repository-url>
-
 cd <repository-folder>
+```
 
+Create a `.env` file in the root directory:
 
-Create a .env file in the root directory and add your Advent of Code session cookie:
-
-env
-
+```env
 SESSION=your_session_cookie_here
+```
 
+Your Advent of Code session cookie is required to retrieve your puzzle inputs.
 
-That's it! You're ready to go.
+And that's it. You're ready to enter the maze.
 
-🧩 Running Solutions
+---
 
-To run a specific day's solution, use:
+## 🧩 Running Solutions
 
-bash
+Execute a specific day's solution using:
 
-npm run day options
+```bash
+npm run day <day> -- <options>
+```
 
+The day is mandatory. Additional arguments are passed sequentially to the solution.
 
-The day is mandatory. Additional arguments are passed sequentially.
+The `--` separator distinguishes npm arguments from the arguments passed to your script.
 
-⭐ Day 1 Examples
+---
 
-Part One — Base Star
+## ⭐ Solutions & Commands
 
-bash
+### 🎁 Day 01 — The Beginning
 
-npm run test 1 k 3 type max
+**Part One · ⭐**
 
+```bash
+npm run test 1 -- k 3 type max
+```
 
-Part Two — Gold Star
+**Part Two · ⭐⭐**
 
-bash
+```bash
+npm run test 1 -- k 3 type min
+```
 
-npm run test 1 k 3 type min
+**Arguments**
 
-Arguments
+| Argument | Description |
+|:---|:---|
+| `k` | Number of elements to consider |
+| `3` | Value of k |
+| `type` | Heap type |
+| `max` | Max Heap |
+| `min` | Min Heap |
 
-Argument	Description
+### 🤖 Day 02 — The Robot
 
-k	Number of elements to consider
+**Part One · ⭐**
 
-3	Value of k
+**Part Two · ⭐⭐**
 
-type	Heap type
+```bash
+npm run test 2 -- type o|r
+```
 
-max	Max Heap
+**Arguments**
 
-min	Min Heap
+| Argument | Description |
+|:---|:---|
+| `type` | Robot behavior |
+| `o` | follow instruction in order |
+| `r` | rearange instructions |
 
-Happy coding, happy holidays, and may your stars shine bright! ⭐🎄
+---
+
+## 🎄 Final Transmission
+
+No speedruns.  
+No AI-generated solutions.  
+No leaderboard pressure.
+
+Just me, my editor, a few algorithms, and 25 little Christmas mysteries.
+
+**Happy coding, happy holidays, and may your stars shine bright.** ⭐

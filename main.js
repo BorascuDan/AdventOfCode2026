@@ -1,4 +1,5 @@
 import { getMostCommonProduct } from "./1/solution.js";
+import { getSteps } from "./2/solution.js";
 import { getInput, parseIdsToArray } from "./utils/utilFunctions.js";
 
 /**
@@ -14,6 +15,10 @@ const problemToMethod = {
   1: {
     solution: getMostCommonProduct,
     parseInput: parseIdsToArray
+  },
+  2: {
+    solution: getSteps,
+    parseInput: (input) => input
   }
 };
 
