@@ -43,3 +43,15 @@ export const getInput = async (day) => {
 export const parseIdsToArray = (input) => {
   return input.split("\n").filter((value) => Boolean(value));
 };
+
+/**
+ * Parses puzzle input into an map.
+ *
+ * Splits the input by newline characters and removes empty entries.
+ * Splits Each element to be one by one
+ * @param {string} input - The raw puzzle input.
+ * @returns {string[]} An array containing the non-empty input lines.
+ */
+export const parseMapToPositions = (input) => {
+  return parseIdsToArray(input).map((row) => row.split(""));
+}

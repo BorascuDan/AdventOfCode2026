@@ -120,6 +120,16 @@ npm run test 2 -- type o|r
 | `o` | follow instruction in order |
 | `r` | rearange instructions |
 
+### 🎄 Day 03 — The Tree map
+
+**Part One · ⭐**
+
+**Part Two · ⭐⭐**
+
+```bash
+npm run test 3
+```
+
 ---
 
 ## 🎄 Final Transmission

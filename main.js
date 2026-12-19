@@ -1,6 +1,7 @@
 import { getMostCommonProduct } from "./1/solution.js";
 import { getSteps } from "./2/solution.js";
-import { getInput, parseIdsToArray } from "./utils/utilFunctions.js";
+import { getSquares } from "./3/solution.js";
+import { getInput, parseIdsToArray, parseMapToPositions } from "./utils/utilFunctions.js";
 
 /**
  * Maps each problem number to its corresponding solution function
@@ -14,11 +15,15 @@ import { getInput, parseIdsToArray } from "./utils/utilFunctions.js";
 const problemToMethod = {
   1: {
     solution: getMostCommonProduct,
-    parseInput: parseIdsToArray
+    parseInput: parseIdsToArray,
   },
   2: {
     solution: getSteps,
-    parseInput: (input) => input
+    parseInput: (input) => input,
+  },
+  3: {
+    solution: getSquares,
+    parseInput: parseMapToPositions,
   }
 };
 
